@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ChangeListManager">
+    <list default="true" id="6a086c65-2d35-41e5-b174-56c0a5d91422" name="Changes" comment="" />
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="NextEditCompletionFeaturesState">
+    <decayedCancelled>
+      <entry key="MS100" value="1.0" />
+      <entry key="MS500" value="1.0" />
+      <entry key="S2" value="1.0" />
+      <entry key="S5" value="1.0" />
+      <entry key="S10" value="1.0" />
+      <entry key="S30" value="1.0000000000000024" />
+      <entry key="S60" value="1.000000108574888" />
+      <entry key="M2" value="1.0007321928771542" />
+      <entry key="M5" value="1.1460539307966953" />
+      <entry key="M10" value="1.8543114440239583" />
+      <entry key="M15" value="2.5394746216241457" />
+      <entry key="M30" value="3.7743230050554217" />
+      <entry key="H1" value="4.72443099886039" />
+      <entry key="H2" value="5.315330763255738" />
+      <entry key="H4" value="5.648627801456227" />
+      <entry key="D1" value="31.224395822407534" />
+      <entry key="W1" value="134.85819691719294" />
+    </decayedCancelled>
+    <decayedSelected>
+      <entry key="MS100" value="0.0" />
+      <entry key="MS500" value="0.0" />
+      <entry key="S2" value="0.0" />
+      <entry key="S5" value="0.0" />
+      <entry key="S10" value="0.0" />
+      <entry key="S30" value="0.0" />
+      <entry key="S60" value="0.0" />
+      <entry key="M2" value="0.0" />
+      <entry key="M5" value="3.744638981397886E-222" />
+      <entry key="M10" value="2.1053936950777742E-111" />
+      <entry key="M15" value="2.2944317810276802E-74" />
+      <entry key="M30" value="4.714472532580356E-37" />
+      <entry key="H1" value="2.8030187278340876E-18" />
+      <entry key="H2" value="7.191112506831288E-9" />
+      <entry key="H4" value="3.704453220657374E-4" />
+      <entry key="D1" value="3.474853622080841" />
+      <entry key="W1" value="17.51125676778358" />
+    </decayedSelected>
+    <decayedShown>
+      <entry key="MS100" value="0.027776333786455314" />
+      <entry key="MS500" value="0.48835426448111363" />
+      <entry key="S2" value="0.8359566292132224" />
+      <entry key="S5" value="0.930836701315027" />
+      <entry key="S10" value="0.964798787994174" />
+      <entry key="S30" value="0.9881258246961423" />
+      <entry key="S60" value="0.9940452907110413" />
+      <entry key="M2" value="0.9977493693784055" />
+      <entry key="M5" value="1.1447827021350439" />
+      <entry key="M10" value="1.8534879258193546" />
+      <entry key="M15" value="2.538804508114678" />
+      <entry key="M30" value="3.7738788435318487" />
+      <entry key="H1" value="4.724166950206605" />
+      <entry key="H2" value="5.315185696386847" />
+      <entry key="H4" value="5.648921948237681" />
+      <entry key="D1" value="34.6990754931284" />
+      <entry key="W1" value="152.369332920049" />
+    </decayedShown>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 3,
+  &quot;fromUser&quot;: false
+}</component>
+  <component name="ProjectId" id="3MKISiX6KoAl07rH9ME7a3us8Od" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "Application.Main.executor": "Run",
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "codeWithMe.voiceChat.enabledByDefault": "false",
+    "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "/home/uliiorin/Documents/projects/parallele_integration/demo",
+    "node.js.detected.package.jshint": "true",
+    "node.js.selected.package.jshint": "",
+    "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Modules",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
+    "settings.editor.selected.configurable": "settings.sync"
+  }
+}]]></component>
+  <component name="RunManager">
+    <configuration name="Main" type="Application" factoryName="Application">
+      <option name="ALTERNATIVE_JRE_PATH" value="25" />
+      <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+      <option name="MAIN_CLASS_NAME" value="demo/src/Main" />
+      <module name="demo" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="JetRunConfigurationType">
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration default="true" type="KotlinStandaloneScriptRunConfigurationType">
+      <option name="filePath" />
+      <method v="2" />
+    </configuration>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-jdk-30f59d01ecdd-2df11533d9fe-intellij.indexing.shared.core-IU-262.11879.100" />
+        <option value="bundled-js-predefined-d6986cc7102b-4abd2a77f808-JavaScript-IU-262.11879.100" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="6a086c65-2d35-41e5-b174-56c0a5d91422" name="Changes" comment="" />
+      <created>1795092833946</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1795092833946</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+</project>
